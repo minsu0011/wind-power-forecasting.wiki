@@ -1,0 +1,7 @@
+- [처음](https://github.com/minsu0011/wind-power-forecasting/wiki/Home)
+- [개발 과정](https://github.com/minsu0011/wind-power-forecasting/wiki/Development-Journey)
+- [모델 구조](https://github.com/minsu0011/wind-power-forecasting/wiki/Model-Evolution)
+- [병목과 해결](https://github.com/minsu0011/wind-power-forecasting/wiki/Bottlenecks-and-Solutions)
+- [결과와 한계](https://github.com/minsu0011/wind-power-forecasting/wiki/Validation-and-Results)
+- [실행](https://github.com/minsu0011/wind-power-forecasting/wiki/How-to-Run)
+- [참고 자료](https://github.com/minsu0011/wind-power-forecasting/wiki/References)
