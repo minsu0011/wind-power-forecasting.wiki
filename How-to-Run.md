@@ -1,4 +1,4 @@
-# 실행과 데이터 준비
+# 설치와 실행
 
 ```bash
 pip install -r requirements.txt
@@ -13,6 +13,6 @@ python scripts/build_features.py --raw-dir data/local/open --cache-dir artifacts
 
 캐시 생성 후 [train_dev.py](https://github.com/minsu0011/wind-power-forecasting/blob/main/scripts/train_dev.py)의 인자로 개발 실험을 실행할 수 있습니다. 원본 입력이 없는 상태에서 모델 결과를 자동 생성하지 않습니다.
 
-2024 gate는 이미 사용한 검증입니다. 단순 실행 확인을 위해 새 gate처럼 다시 열지 않습니다. 모델 선택·공개 후처리·최종 성능 검증의 역할을 구분해 사용합니다.
+평가 기간별 결과와 사용 이력은 [평가 문서](https://github.com/minsu0011/wind-power-forecasting/wiki/Validation-and-Results)에 있습니다.
 
 [특징 생성 코드](https://github.com/minsu0011/wind-power-forecasting/blob/main/scripts/build_features.py) · [평가 코드](https://github.com/minsu0011/wind-power-forecasting/blob/main/src/metric.py) · [기존 모델 계보](https://github.com/minsu0011/wind-power-forecasting/blob/main/docs/model-evolution.md)
